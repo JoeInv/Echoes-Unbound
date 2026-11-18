@@ -4,5 +4,5 @@ using UnityEngine;
 // Nothing additional is added here yet
 public class StandardRobot : RobotBase
 {
-
+  
 }

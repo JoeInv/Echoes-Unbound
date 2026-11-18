@@ -1,6 +1,8 @@
 using System.Collections.Generic;
 using UnityEngine;
 
+
+//This script handles the placement spots where players can place their echoes and checks if they are available or in-use
 public class PlacementSpot : MonoBehaviour
 {
   public static readonly List<PlacementSpot> allSpots = new List<PlacementSpot>();
@@ -27,5 +29,10 @@ public class PlacementSpot : MonoBehaviour
   public void ShowMarker(bool visible)
   {
     marker.SetActive(visible && !IsOccupied);
+  }
+
+  public void IsFree()
+  {
+    IsOccupied = false;
   }
 }

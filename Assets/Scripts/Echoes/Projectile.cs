@@ -1,6 +1,7 @@
 using System;
 using UnityEngine;
 
+//This script is used for the basic projectile that some of the echoes fire
 public class Projectile : MonoBehaviour
 {
    [SerializeField] private float speed = 5f;

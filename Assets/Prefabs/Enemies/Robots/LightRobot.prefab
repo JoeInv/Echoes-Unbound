@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 2840862712340017609}
   - component: {fileID: 6682615930502213772}
   - component: {fileID: 2482135448393539380}
+  - component: {fileID: 6801936738920136018}
   m_Layer: 0
   m_Name: LightRobot
   m_TagString: Untagged
@@ -106,11 +107,35 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c15bc3537e2e1e94186ff3cd4fae4131, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StandardRobot
+  currencyReward: 5
   speed: 4
   health: 5
   arrivalDistance: 0.05
   slowTintColor: {r: 0, g: 1, b: 0, a: 1}
   selectionIndicator: {fileID: 2333610796310616515}
+  enemyName: Light Robot
+--- !u!95 &6801936738920136018
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4681664992057549090}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: e1d6f4846f58ccf46820bc464d31c5d0, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1001 &8592728064826754905
 PrefabInstance:
   m_ObjectHideFlags: 0

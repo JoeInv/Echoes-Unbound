@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe2cb7512cd042c46a01201d0a2579ee, type: 3}
+  m_Name: EchoCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::EchoCatalog
+  entries:
+  - name: Bloog
+    prefab: {fileID: 2803895568613368002, guid: bbd3be53e8c648c43ba93b5dc6d6efc8, type: 3}
+    icon: {fileID: 8399666604731756659, guid: db230a158618b424bb0291a1a084b2cb, type: 3}
+  - name: Chomp
+    prefab: {fileID: 3680712062629509244, guid: ac76c1a2f49fbec4c9a1a22819f5a90f, type: 3}
+    icon: {fileID: 712375868728954502, guid: 1abea7200181ff8448d11520b522a839, type: 3}
+  - name: Nomed
+    prefab: {fileID: 7031161392671382227, guid: 5c842ebaabdb29f4a88ca40a0284b440, type: 3}
+    icon: {fileID: -617473906732863808, guid: d2aa3201f4938764db5c33a188f424fc, type: 3}
+  - name: Gloob
+    prefab: {fileID: 1615809850989383762, guid: b1340eabb7b131444811249e5e4650f7, type: 3}
+    icon: {fileID: -3263309154711798340, guid: 854ad524318ec284cb4a61894f26fc1b, type: 3}
+  - name: Marrowisp
+    prefab: {fileID: 7708439773751122373, guid: 7723cc68ce7ff3a4cb96fbd1736f6654, type: 3}
+    icon: {fileID: 5563527101038701619, guid: 500e3d39e022924489d7792e6a5fafd8, type: 3}
+  - name: Beam
+    prefab: {fileID: 1765491006582766155, guid: 9a1a20edc51fffb408ea5706084934eb, type: 3}
+    icon: {fileID: -2486285520216336645, guid: e922b359c57d99f49a76463b6e4ae4ba, type: 3}
+  - name: Bonklet
+    prefab: {fileID: 4144801318965469097, guid: c8b7629dab6726f4ab1963ec861bc847, type: 3}
+    icon: {fileID: 3694261078260737984, guid: 5f9e5565fc530b24dad1fb0bc80d269f, type: 3}
+  - name: Emberwyrm
+    prefab: {fileID: 9087657176737199658, guid: 1fbe3adbf1ac25a42a2080bf1fd1f40a, type: 3}
+    icon: {fileID: 3167320212807113534, guid: e620e1cae79536a42a225d8c66a6e0a2, type: 3}
+  - name: Fungoid
+    prefab: {fileID: 5550177044661989190, guid: b72820ca75c3a714b9140ebe63670ca0, type: 3}
+    icon: {fileID: 5827293808285669160, guid: 66ad758ea0bd4214d9c1841c2eabadf2, type: 3}
+  - name: Gelo
+    prefab: {fileID: 1824368196929385796, guid: 73a03d0c6464fbd4c8988756a8d537ce, type: 3}
+    icon: {fileID: -5759413403508715668, guid: 0375c847cc6985e4dbc530ce51d37179, type: 3}
+  - name: Spike
+    prefab: {fileID: 677724950248519451, guid: ca3db3e9aaaed66459114bdcbbc5db8f, type: 3}
+    icon: {fileID: 8153257033118722256, guid: 68849c6cec8e0e24abb0d8139de60da9, type: 3}
+  - name: Sprig
+    prefab: {fileID: 6906668718168022297, guid: c4bff8628bd5ea04696cee996dcf4ca3, type: 3}
+    icon: {fileID: 8048008875741887255, guid: 097c29cf03ab0a5419c492558faafbf1, type: 3}

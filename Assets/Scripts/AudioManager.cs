@@ -1,0 +1,46 @@
+using UnityEngine;
+using UnityEngine.Audio;
+
+//This script is used to manage the audio and split the music and sfx audio into their own things
+public class AudioManager : MonoBehaviour
+{
+    public static AudioManager Instance {get; private set;}
+    [SerializeField] private AudioMixer audioMixer;
+    [SerializeField] private AudioSource musicSource;
+    private const string MusicParam = "MusicVol";
+    private const string SFXParam = "SfxVol";
+
+    private void Awake()
+    {
+        if (Instance != null && Instance != this)
+        {
+            Destroy(this.gameObject);
+            return;
+        }
+        Instance = this;
+        DontDestroyOnLoad(gameObject);
+    }
+
+    public void PlayMusic(AudioClip clip)
+    {
+        if (musicSource == null || clip == null) return;
+        if (musicSource.clip == clip && musicSource.isPlaying) return;
+
+        musicSource.clip = clip;
+        musicSource.loop = true;
+        musicSource.Play();
+    }
+
+    public void SetMusicVolume(float volume01)
+    {
+        //This converts the slider value to decibels since that is what the audioMixer uses
+        float dB = volume01 > 0.0001f ? Mathf.Log10(volume01) * 20f : -80f;
+        audioMixer.SetFloat(MusicParam, dB);
+    }
+
+    public void SetSFXVolume (float volume01)
+    {
+        float dB = volume01 > 0.0001f ? Mathf.Log10(volume01) * 20f : -80f;
+        audioMixer.SetFloat(SFXParam, dB);
+    }
+}

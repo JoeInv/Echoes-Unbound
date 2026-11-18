@@ -1,0 +1,523 @@
+fileFormatVersion: 2
+guid: 313e6b2e0d0b25f44b378802df2fb090
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 612987154760637802
+    second: FiddleDog_special_0
+  - first:
+      213: 8666234919459409764
+    second: FiddleDog_special_1
+  - first:
+      213: -1215148755040301148
+    second: FiddleDog_special_2
+  - first:
+      213: -4507756055500300598
+    second: FiddleDog_special_3
+  - first:
+      213: 3742347157695436638
+    second: FiddleDog_special_4
+  - first:
+      213: -7665128676542092104
+    second: FiddleDog_special_5
+  - first:
+      213: 7244355064222052712
+    second: FiddleDog_special_6
+  - first:
+      213: 6714674950528683187
+    second: FiddleDog_special_7
+  - first:
+      213: -2189093712172090877
+    second: FiddleDog_special_8
+  - first:
+      213: -8590552993640002552
+    second: FiddleDog_special_9
+  - first:
+      213: -6191281928700270529
+    second: FiddleDog_special_10
+  - first:
+      213: 372923292463681156
+    second: FiddleDog_special_11
+  - first:
+      213: -5249864186222944367
+    second: FiddleDog_special_12
+  - first:
+      213: 7955792248412629916
+    second: FiddleDog_special_13
+  - first:
+      213: 4951957325797579342
+    second: FiddleDog_special_14
+  - first:
+      213: 5138770321231516127
+    second: FiddleDog_special_15
+  - first:
+      213: 4397224933659462039
+    second: FiddleDog_special_16
+  - first:
+      213: 8654968091289016705
+    second: FiddleDog_special_17
+  - first:
+      213: 3855998919874139045
+    second: FiddleDog_special_18
+  - first:
+      213: -7015602725535328620
+    second: FiddleDog_special_19
+  - first:
+      213: -3632816348453027990
+    second: FiddleDog_special_20
+  - first:
+      213: 6090118443933503584
+    second: FiddleDog_special_21
+  - first:
+      213: -7708907869902079488
+    second: FiddleDog_special_22
+  - first:
+      213: 5834625311829914986
+    second: FiddleDog_special_23
+  - first:
+      213: 5905310136126449037
+    second: FiddleDog_special_24
+  - first:
+      213: 5172254961777692208
+    second: FiddleDog_special_25
+  - first:
+      213: -70358875424341778
+    second: FiddleDog_special_26
+  - first:
+      213: -1271784296827717354
+    second: FiddleDog_special_27
+  - first:
+      213: 3642911350908767525
+    second: FiddleDog_special_28
+  - first:
+      213: -6861894917507939465
+    second: FiddleDog_special_29
+  - first:
+      213: 501060372550188420
+    second: FiddleDog_special_30
+  - first:
+      213: -7180488339749810565
+    second: FiddleDog_special_31
+  - first:
+      213: -1287392664242253016
+    second: FiddleDog_special_32
+  - first:
+      213: 5605605753214660475
+    second: FiddleDog_special_33
+  - first:
+      213: -2129452582166625844
+    second: FiddleDog_special_34
+  - first:
+      213: -5208814880792883555
+    second: FiddleDog_special_35
+  - first:
+      213: -6864765581223227782
+    second: FiddleDog_special_36
+  - first:
+      213: 97608129676813744
+    second: FiddleDog_special_37
+  - first:
+      213: 1079053748178206208
+    second: FiddleDog_special_38
+  - first:
+      213: 6851902005376592523
+    second: FiddleDog_special_39
+  - first:
+      213: -403181781953229932
+    second: FiddleDog_special_40
+  - first:
+      213: 7394618882973195619
+    second: FiddleDog_special_41
+  - first:
+      213: 2205918064725942027
+    second: FiddleDog_special_42
+  - first:
+      213: 6528097051873862431
+    second: FiddleDog_special_43
+  - first:
+      213: 4714030836214208596
+    second: FiddleDog_special_44
+  - first:
+      213: 6139471608878858033
+    second: FiddleDog_special_45
+  - first:
+      213: 5022141391181532194
+    second: FiddleDog_special_46
+  - first:
+      213: 9124919083504192762
+    second: FiddleDog_special_47
+  - first:
+      213: -4564731558539034639
+    second: FiddleDog_special_48
+  - first:
+      213: -3753046419916649129
+    second: FiddleDog_special_49
+  - first:
+      213: -7041333614190359354
+    second: FiddleDog_special_50
+  - first:
+      213: 4161114286725268059
+    second: FiddleDog_special_51
+  - first:
+      213: -3759012537464460458
+    second: FiddleDog_special_52
+  - first:
+      213: -7791144235112599883
+    second: FiddleDog_special_53
+  - first:
+      213: -3518547811367987516
+    second: FiddleDog_special_54
+  - first:
+      213: -3268713718721609341
+    second: FiddleDog_special_55
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FiddleDog_special_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 432
+        width: 144
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6d926bc194c18800800000000000000
+      internalID: 612987154760637802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FiddleDog_special_1
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 432
+        width: 144
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46fc67a5eb6a44870800000000000000
+      internalID: 8666234919459409764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FiddleDog_special_2
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 432
+        width: 144
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4af809a35ace22fe0800000000000000
+      internalID: -1215148755040301148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FiddleDog_special_3
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 432
+        width: 144
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aced9c920cb3171c0800000000000000
+      internalID: -4507756055500300598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FiddleDog_special_4
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 432
+        width: 144
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5711a089ec7fe330800000000000000
+      internalID: 3742347157695436638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FiddleDog_special_5
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 432
+        width: 144
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bc6c0d841eff9590800000000000000
+      internalID: -7665128676542092104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FiddleDog_special_6
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 432
+        width: 144
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 861f1c57c8e198460800000000000000
+      internalID: 7244355064222052712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FiddleDog_special_7
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 432
+        width: 144
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bcc978aa415f2d50800000000000000
+      internalID: 6714674950528683187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a58ac4f5aaca45147b9795324da8bb75
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":144.0,"y":144.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      FiddleDog_special_0: 612987154760637802
+      FiddleDog_special_1: 8666234919459409764
+      FiddleDog_special_10: -6191281928700270529
+      FiddleDog_special_11: 372923292463681156
+      FiddleDog_special_12: -5249864186222944367
+      FiddleDog_special_13: 7955792248412629916
+      FiddleDog_special_14: 4951957325797579342
+      FiddleDog_special_15: 5138770321231516127
+      FiddleDog_special_16: 4397224933659462039
+      FiddleDog_special_17: 8654968091289016705
+      FiddleDog_special_18: 3855998919874139045
+      FiddleDog_special_19: -7015602725535328620
+      FiddleDog_special_2: -1215148755040301148
+      FiddleDog_special_20: -3632816348453027990
+      FiddleDog_special_21: 6090118443933503584
+      FiddleDog_special_22: -7708907869902079488
+      FiddleDog_special_23: 5834625311829914986
+      FiddleDog_special_24: 5905310136126449037
+      FiddleDog_special_25: 5172254961777692208
+      FiddleDog_special_26: -70358875424341778
+      FiddleDog_special_27: -1271784296827717354
+      FiddleDog_special_28: 3642911350908767525
+      FiddleDog_special_29: -6861894917507939465
+      FiddleDog_special_3: -4507756055500300598
+      FiddleDog_special_30: 501060372550188420
+      FiddleDog_special_31: -7180488339749810565
+      FiddleDog_special_4: 3742347157695436638
+      FiddleDog_special_5: -7665128676542092104
+      FiddleDog_special_6: 7244355064222052712
+      FiddleDog_special_7: 6714674950528683187
+      FiddleDog_special_8: -2189093712172090877
+      FiddleDog_special_9: -8590552993640002552
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
