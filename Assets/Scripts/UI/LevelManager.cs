@@ -29,6 +29,7 @@ public class LevelManager : MonoBehaviour
 
     public void LoadLevel(string sceneName)
     {
+        AudioManager.Instance.ButtonSFX();
         levelSelectPanel.SetActive(false);
         loadoutManager.Open(sceneName);
     }

@@ -652,6 +652,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
   audioMixer: {fileID: 24100000, guid: 1fac8deb2497ca640860ec65b53beb85, type: 2}
   musicSource: {fileID: 1805991383}
+  sfxSource: {fileID: 0}
+  buttonClip: {fileID: 0}
 --- !u!4 &298589143
 Transform:
   m_ObjectHideFlags: 0
@@ -1392,11 +1394,11 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1071526241}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 771, y: 499}
-  m_SizeDelta: {x: 168.4688, y: 50}
-  m_Pivot: {x: 0.5, y: 0.5}
+  m_AnchorMin: {x: 1, y: 1}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: -313.07983, y: -16}
+  m_SizeDelta: {x: 168.46875, y: 50}
+  m_Pivot: {x: 1, y: 1}
 --- !u!114 &480130230
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -26852,11 +26854,11 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1071526241}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 771, y: 445}
-  m_SizeDelta: {x: 168.4688, y: 50}
-  m_Pivot: {x: 0.5, y: 0.5}
+  m_AnchorMin: {x: 1, y: 1}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: -313.08, y: -66}
+  m_SizeDelta: {x: 168.46875, y: 50}
+  m_Pivot: {x: 1, y: 1}
 --- !u!114 &554487456
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -26886,8 +26888,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4292173311
-  m_fontColor: {r: 1, g: 0.36320752, b: 0.8342636, a: 1}
+    rgba: 4281073919
+  m_fontColor: {r: 1, g: 0, b: 0.17174721, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -27137,6 +27139,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LevelMusic
   musicClip: {fileID: 8300000, guid: 3e95241a01196cf4f88eddc658906c55, type: 3}
+  clipVolume: 0.4
 --- !u!4 &574760523
 Transform:
   m_ObjectHideFlags: 0
@@ -27556,7 +27559,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.081879, y: -3.5441}
+  m_AnchoredPosition: {x: -0.08203125, y: -3.5441}
   m_SizeDelta: {x: 1831.7, y: 113.3084}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &665034077
@@ -31046,11 +31049,11 @@ RectTransform:
   - {fileID: 665034076}
   m_Father: {fileID: 1071526241}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -240.04, y: 483.5}
-  m_SizeDelta: {x: 15980, y: -932.7188}
-  m_Pivot: {x: 0.5, y: 0.5}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 0.00012207031, y: 0}
+  m_SizeDelta: {x: 18317, y: 147.28119}
+  m_Pivot: {x: 0, y: 1}
 --- !u!114 &1389672284
 MonoBehaviour:
   m_ObjectHideFlags: 0

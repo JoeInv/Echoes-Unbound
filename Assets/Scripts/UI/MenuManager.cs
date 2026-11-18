@@ -26,18 +26,21 @@ public class MenuManager : MonoBehaviour
     {
         levelMenu.SetActive(false);
         collectionPanel.SetActive(true);
+        AudioManager.Instance.ButtonSFX();
     }
 
     public void OnStartGameButton()
     {
         mainMenu.SetActive(false);
         levelMenu.SetActive(true);
+        AudioManager.Instance.ButtonSFX();
     }
 
     public void OnSettingsButton()
     {
         mainMenu.SetActive(false);
         settingsMenu.SetActive(true);
+        AudioManager.Instance.ButtonSFX();
     }
 
     public void OnBack()
@@ -45,24 +48,28 @@ public class MenuManager : MonoBehaviour
         levelMenu.SetActive(false);
         settingsMenu.SetActive(false);
         mainMenu.SetActive(true);
+        AudioManager.Instance.ButtonSFX();
     }
 
     public void OnCollectionBack()
     {
         levelMenu.SetActive(true);
         collectionPanel.SetActive(false);
+        AudioManager.Instance.ButtonSFX();
     }
 
     public void OnFusionBack()
     {
         collectionPanel.SetActive(true);
         fusionPanel.SetActive(false);
+        AudioManager.Instance.ButtonSFX();
     }
 
     public void OnFusionButton()
     {
         collectionPanel.SetActive(false);
         fusionPanel.SetActive(true);
+        AudioManager.Instance.ButtonSFX();
     }
 
     public void OnQuitButton()

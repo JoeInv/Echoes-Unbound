@@ -64,6 +64,7 @@ public class SelectionIndicator : MonoBehaviour
 // Selects the given selectable object, updating the selection indicator accordingly
     private void Select(IsSelectable selectable)
     {
+        AudioManager.Instance.ButtonSFX();
         if (Selected == selectable) return; // Already selected
 
         Selected?.SetSelectionIndicator(false);

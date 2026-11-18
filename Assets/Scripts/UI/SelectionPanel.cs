@@ -84,9 +84,21 @@ public class SelectionPanel : MonoBehaviour
     
     }
     
-    public void OnDamageUpgradePressed() => TryUpgrade(EchoBase.UpgradeType.Damage);
-    public void OnRangeUpgradePressed() => TryUpgrade(EchoBase.UpgradeType.Range); 
-    public void OnAttackSpeedUpgradePressed() => TryUpgrade(EchoBase.UpgradeType.AttackSpeed);
+    public void OnDamageUpgradePressed()
+    {
+        TryUpgrade(EchoBase.UpgradeType.Damage);
+        AudioManager.Instance.ButtonSFX();
+    }
+    public void OnRangeUpgradePressed()
+    {
+        TryUpgrade(EchoBase.UpgradeType.Range);
+        AudioManager.Instance.ButtonSFX();
+    }
+    public void OnAttackSpeedUpgradePressed() 
+    {
+        TryUpgrade(EchoBase.UpgradeType.AttackSpeed);
+        AudioManager.Instance.ButtonSFX();
+    }
 
     private void TryUpgrade(EchoBase.UpgradeType type)
     {
@@ -102,6 +114,7 @@ public class SelectionPanel : MonoBehaviour
         selectionIndicator.Deselect();
         panel.SetActive(false);
         upgradePanel.SetActive(false);
+        AudioManager.Instance.ButtonSFX();
     }
 
     public void OnPickUpPressed()
@@ -114,15 +127,18 @@ public class SelectionPanel : MonoBehaviour
         warning.SetActive(false);
         upgradePanel.SetActive(false);
         PlacementManager.Instance.PickUpEcho(selectedEcho);
+        AudioManager.Instance.ButtonSFX();
     }
 
     public void showWarning()
     {
         warning.SetActive(true);
+        AudioManager.Instance.ButtonSFX();
     }
 
     public void cancelPickUp()
     {
         warning.SetActive(false);
+        AudioManager.Instance.ButtonSFX();
     }
 }

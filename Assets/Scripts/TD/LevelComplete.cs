@@ -54,18 +54,21 @@ public class LevelComplete : MonoBehaviour
     //Allows the user to go to loadout screen before moving onto the next level
     public void OnNextLevelButton()
     {
+        AudioManager.Instance.ButtonSFX();
         PendingLoadout.SceneName = nextLevelScene;
         SceneManager.LoadScene(mainMenuScene);
     }
 
     public void OnPlayAgainButton()
     {
+        AudioManager.Instance.ButtonSFX();
         PendingLoadout.SceneName = SceneManager.GetActiveScene().name;
         SceneManager.LoadScene(mainMenuScene);
     }
 
     public void OnMainMenuButton()
     {
+        AudioManager.Instance.ButtonSFX();
         PendingLoadout.SceneName = null;
         SceneManager.LoadScene(mainMenuScene);
     }

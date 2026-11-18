@@ -7,8 +7,10 @@ public class AudioManager : MonoBehaviour
     public static AudioManager Instance {get; private set;}
     [SerializeField] private AudioMixer audioMixer;
     [SerializeField] private AudioSource musicSource;
+    [SerializeField] private AudioSource sfxSource;
+    [SerializeField] private AudioClip buttonClip;
     private const string MusicParam = "MusicVol";
-    private const string SFXParam = "SfxVol";
+    private const string SFXParam = "SFXVol";
 
     private void Awake()
     {
@@ -21,14 +23,27 @@ public class AudioManager : MonoBehaviour
         DontDestroyOnLoad(gameObject);
     }
 
-    public void PlayMusic(AudioClip clip)
+    public void PlayMusic(AudioClip clip, float clipVolume)
     {
         if (musicSource == null || clip == null) return;
+        musicSource.volume = Mathf.Clamp01(clipVolume);
         if (musicSource.clip == clip && musicSource.isPlaying) return;
 
         musicSource.clip = clip;
         musicSource.loop = true;
         musicSource.Play();
+    }
+
+    public void PlaySFX(AudioClip clip)
+    {
+        if (sfxSource == null || clip == null) return;
+        sfxSource.PlayOneShot(clip);
+    }
+
+    public void ButtonSFX()
+    {
+        if (sfxSource == null || buttonClip == null) return;
+        sfxSource.PlayOneShot(buttonClip);
     }
 
     public void SetMusicVolume(float volume01)

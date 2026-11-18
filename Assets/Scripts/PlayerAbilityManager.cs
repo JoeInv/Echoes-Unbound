@@ -80,6 +80,7 @@ public class PlayerAbilityManager : MonoBehaviour
 
     public void BombPressed()
     {
+        AudioManager.Instance.ButtonSFX();
         // Queue a bomb only if it is available and not on cooldown.
         if (!BombReady) return;
         activeAbility = ActiveAbility.Bomb;
@@ -87,6 +88,7 @@ public class PlayerAbilityManager : MonoBehaviour
 
     public void FreezePressed()
     {
+        AudioManager.Instance.ButtonSFX();
         // Queue a freeze blast only when the freeze cooldown is ready.
         if (!FreezeReady) return;
         activeAbility = ActiveAbility.Freeze;

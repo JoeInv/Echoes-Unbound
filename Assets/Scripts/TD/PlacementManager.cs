@@ -108,6 +108,7 @@ public class PlacementManager : MonoBehaviour
     // Selects an Echo for placement if available
     public void SelectEcho(int index)
     {
+        AudioManager.Instance.ButtonSFX();
         EchoLoadout loadout = echoLoadouts[index];
         if (loadout.availableCount <= 0)
         {
@@ -161,6 +162,7 @@ public class PlacementManager : MonoBehaviour
         EchoLoadout loadout = echoLoadouts[selectedIndex];
         EchoBase placed = Instantiate(loadout.prefab, spot.transform.position, Quaternion.identity);
         placed.occupiedSpot = spot;
+        placed.SetFusionLevel(loadout.fusionLvl);
         spot.MarkOccupied();
         loadout.availableCount--;
         Debug.Log($"Placed {loadout.name}. Remaining: {loadout.availableCount}");

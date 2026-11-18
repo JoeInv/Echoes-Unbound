@@ -74,6 +74,7 @@ public class EchoCollectionManager : MonoBehaviour
     //Pulls up the details panel for an individual echo showing its desc, stats, & upgrades
     private void ShowDetail(EchoEntry entry, PlayerEchoes echo)
     {
+        AudioManager.Instance.ButtonSFX();
         detailPanel.SetActive(true);
         icon.sprite = entry.icon;
         nameText.text = entry.name;
@@ -85,6 +86,7 @@ public class EchoCollectionManager : MonoBehaviour
 
     public void OnClosePressed()
     {
+        AudioManager.Instance.ButtonSFX();
         detailPanel.SetActive(false);
     }
 

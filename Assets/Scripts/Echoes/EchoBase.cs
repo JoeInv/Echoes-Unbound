@@ -17,13 +17,16 @@ public class EchoBase : MonoBehaviour, IsSelectable
     [SerializeField] protected float attackCooldown = 1f;
     [SerializeField] protected Projectile projectilePrefab;
     protected Animator animator;
+    private int fusionLvl = 1;
+    private const float StatBonus = 1.1f; //Used for fusion lvl 2
+    private const float UpgradeDiscount = 0.8f; //Used for fusion lvl 3
     protected virtual string attackDesc => "";
     public string AttackDesc => attackDesc;
     public Upgrade[] GetUpgrades(UpgradeType type) => GetTiers(type);
     public virtual string echoName => "Unknown Echo";
     protected virtual int echoId => 0; // Default echo ID, should be overridden in derived classes
     public int EchoId => echoId; // Public getter for echoId
-    private float cooldownTimer = 2f;
+    private float cooldownTimer = 0f;
     public static readonly List<EchoBase> ActiveEchoes = new List<EchoBase>();
     [SerializeField] private GameObject selectionIndicator;
     [SerializeField] private Upgrade[] damageUpgrades;
@@ -52,6 +55,17 @@ public class EchoBase : MonoBehaviour, IsSelectable
         animator = GetComponent<Animator>();
         originalColor = GetComponent<SpriteRenderer>().color;
         CreateRangeIndicator();
+    }
+
+    public void SetFusionLevel(int lvl)
+    {
+        fusionLvl = lvl;
+        if (fusionLvl >= 2)
+        {
+            damage *= StatBonus;
+            range *= StatBonus;
+            UpdateRangeIndicator();
+        }
     }
 
     //Creates a range circle ingame so players can see how far the echoes can reach
@@ -336,10 +350,12 @@ public class EchoBase : MonoBehaviour, IsSelectable
 
     public bool IsMaxedOut(UpgradeType type) => GetCurrentTier(type) >= GetMaxTier(type);
 
+    private float UpgradeCostDiscount => fusionLvl >= 3 ? UpgradeDiscount : 1f;
     public int GetNextUpgradeCost(UpgradeType type)
     {
         if (IsMaxedOut(type)) return -1; // No more upgrades available
-        return GetTiers(type)[GetCurrentTier(type)].cost;
+        int baseCost = GetTiers(type)[GetCurrentTier(type)].cost;
+        return Mathf.RoundToInt(baseCost * UpgradeCostDiscount);
     }
 
     public bool TryUpgrade(UpgradeType type)

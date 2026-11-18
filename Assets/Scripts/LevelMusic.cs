@@ -4,9 +4,10 @@ using UnityEngine;
 public class LevelMusic : MonoBehaviour
 {
     [SerializeField] private AudioClip musicClip;
+    [SerializeField] private float clipVolume = 1f;
     void Start()
     {
-        AudioManager.Instance.PlayMusic(musicClip);
+        AudioManager.Instance.PlayMusic(musicClip, clipVolume);
     }
 
 }

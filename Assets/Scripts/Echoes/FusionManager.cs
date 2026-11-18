@@ -79,6 +79,7 @@ public class FusionManager : MonoBehaviour
 
     private void OnCardClicked(PlayerEchoes echo)
     {
+        AudioManager.Instance.ButtonSFX();
         if (slotAEcho == null)
         {
             slotAEcho = echo;
@@ -98,6 +99,7 @@ public class FusionManager : MonoBehaviour
 
     public void OnSlotAClicked()
     {
+        AudioManager.Instance.ButtonSFX();
         slotAEcho = null;
         RefreshSlots();
         UpdateFuseButton();
@@ -105,6 +107,7 @@ public class FusionManager : MonoBehaviour
 
     public void OnSlotBClicked()
     {
+        AudioManager.Instance.ButtonSFX();
         slotBEcho = null;
         RefreshSlots();
         UpdateFuseButton();
@@ -140,6 +143,7 @@ public class FusionManager : MonoBehaviour
 
     public void OnFusePressed()
     {
+        AudioManager.Instance.ButtonSFX();
         if (slotAEcho == null || slotBEcho == null) return;
         if (slotAEcho.echo_id != slotBEcho.echo_id || slotAEcho.fusion_lvl != slotBEcho.fusion_lvl) return;
 

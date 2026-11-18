@@ -15,6 +15,7 @@ public class CatchButton : MonoBehaviour
 
     public void OnCatchButtonPressed()
     {
+        AudioManager.Instance.ButtonSFX();
         RobotBase selectedEnemy = selectionIndicator.Selected as RobotBase;
         if (selectedEnemy == null || !selectedEnemy.isCatchable) return;
 

@@ -8,6 +8,6 @@ public class LivesCounter : MonoBehaviour
     [SerializeField] private TMP_Text livesText;
     public void UpdateLives()
     {
-        livesText.text = $"{Lives.Instance.CurrentLives}";
+        livesText.text = $"Lives: {Lives.Instance.CurrentLives}";
     }
 }

@@ -38,6 +38,7 @@ public class LoadoutManager : MonoBehaviour
 
     public void OnBackPressed()
     {
+        AudioManager.Instance.ButtonSFX();
         gameObject.SetActive(false);
         levelSelect.SetActive(true);
     }
@@ -81,6 +82,7 @@ public class LoadoutManager : MonoBehaviour
 
     private void OnCardClicked(PlayerEchoes echo)
     {
+        AudioManager.Instance.ButtonSFX();
         //If the echo has already been chosen remove it from the loadout
         if (selectedStacks.Contains(echo))
         {
@@ -105,6 +107,7 @@ public class LoadoutManager : MonoBehaviour
 
     public void OnStartPressed()
     {
+        AudioManager.Instance.ButtonSFX();
         if (selectedStacks.Count == 0) return;
 
         LoadoutSelection.selected.Clear();
