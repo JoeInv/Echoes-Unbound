@@ -7,6 +7,7 @@ public class SelectionPanel : MonoBehaviour
 {
     [SerializeField] private SelectionIndicator selectionIndicator;
     [SerializeField] private GameObject panel;
+    [SerializeField] private GameObject hotbarPanel;
     [SerializeField] private TMP_Text healthText;
     [SerializeField] private TMP_Text nameText;
 
@@ -35,6 +36,7 @@ public class SelectionPanel : MonoBehaviour
         }
         else
         {
+            hotbarPanel.SetActive(true);
             panel.SetActive(false); // Hide the panel if nothing is selected
             upgradePanel.SetActive(false); // Hide the upgrade panel if nothing is selected
         }
@@ -44,6 +46,7 @@ public class SelectionPanel : MonoBehaviour
     {
         nameText.text = enemy.enemyName;
         healthText.enabled = true;
+        hotbarPanel.SetActive(false);
         pickupButton.SetActive(false);
         upgradePanel.SetActive(false); // Hide upgrade panel for enemies
         panel.SetActive(true);
@@ -53,6 +56,7 @@ public class SelectionPanel : MonoBehaviour
 
     private void ShowEchoInfo(EchoBase echo)
     {
+        hotbarPanel.SetActive(false);
         nameText.text = echo.echoName;
         healthText.enabled = false; // Hide health text for echoes
         upgradePanel.SetActive(true); // Show upgrade panel for echoes
@@ -109,6 +113,7 @@ public class SelectionPanel : MonoBehaviour
 
     public void OnCloseButtonPressed()
     {
+        hotbarPanel.SetActive(true);
         catchButton.SetActive(false);
         pickupButton.SetActive(false);
         selectionIndicator.Deselect();

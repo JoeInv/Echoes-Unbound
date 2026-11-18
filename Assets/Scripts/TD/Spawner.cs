@@ -26,9 +26,11 @@ public class Spawner : MonoBehaviour
 {
     [SerializeField] private List<Wave> waves;
     [SerializeField] private Path path;
+    [SerializeField] private WaveCounter waveCounter;
 
     private int currentWaveIndex = 0;
     private float spawnTimer;
+    private float elapsedTime;
     private int enemiesSpawned;
     private int enemiesRemaining;
 
@@ -38,8 +40,14 @@ public class Spawner : MonoBehaviour
     private Wave currentWave => waves[currentWaveIndex];
 
 
+    private void Start()
+    {
+        waveCounter.UpdateWaves(currentWaveIndex + 1, waves.Count);
+    }
     private void Update()
     {
+        elapsedTime += Time.deltaTime;
+        if (elapsedTime < 5f) return; //Adds a 5 second grace period to the start of the level
         if (currentWaveIndex >= waves.Count) return;
         if (enemiesSpawned >= currentWave.totalEnemies) return;
 
@@ -118,6 +126,10 @@ public class Spawner : MonoBehaviour
         if (currentWaveIndex >= waves.Count)
         {
             OnAllWavesCompleted?.Invoke();
+        }
+        else
+        {
+            waveCounter.UpdateWaves(currentWaveIndex + 1, waves.Count);
         }
     }
 }

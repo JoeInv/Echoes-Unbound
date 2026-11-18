@@ -1,3 +1,5 @@
+using System.Collections;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.Audio;
 
@@ -21,6 +23,16 @@ public class AudioManager : MonoBehaviour
         }
         Instance = this;
         DontDestroyOnLoad(gameObject);
+
+        StartCoroutine(ApplySavedVolume());
+    }
+
+    //Needed to be done this way so it waits a frame before applying the users saved prefs because otherwise they get overwritten
+    private IEnumerator ApplySavedVolume()
+    {
+        yield return null;
+        SetMusicVolume(PlayerPrefs.GetFloat("MusicVol", 0.75f));
+        SetSFXVolume(PlayerPrefs.GetFloat("SFXVol", 0.75f));
     }
 
     public void PlayMusic(AudioClip clip, float clipVolume)
