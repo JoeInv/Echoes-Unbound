@@ -202,7 +202,8 @@ public class PlacementManager : MonoBehaviour
     private void HideMarkers()
     {
         bombButton.SetActive(true);
-        freezeButton.SetActive(true);
+        bool freezeUnlocked = SaveManager.Instance.IsAbilityUnlocked(SaveManager.Instance.CurrentSaveId, SaveManager.FreezeAbilityId);
+        freezeButton.SetActive(freezeUnlocked);
         foreach (PlacementSpot spot in PlacementSpot.allSpots)
         {
             spot.ShowMarker(false);

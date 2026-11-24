@@ -10,6 +10,7 @@ public class LevelComplete : MonoBehaviour
     [SerializeField] private int levelNumber = 1;
     [SerializeField] private GameObject winPanel;
     [SerializeField] private GameObject losePanel;
+    [SerializeField] private GameObject pauseButton;
 
     private bool levelEnded; //A guard so nothing double fires when a level is completed
     private void OnEnable()
@@ -39,6 +40,7 @@ public class LevelComplete : MonoBehaviour
         }
 
         if (winPanel != null) winPanel.SetActive(true);
+        if (pauseButton != null) pauseButton.SetActive(false);
     }
 
     private void HandleLevelFailed()
@@ -49,6 +51,7 @@ public class LevelComplete : MonoBehaviour
         Debug.Log("Level failed");
 
         if (losePanel != null) losePanel.SetActive(true);
+        if (pauseButton != null) pauseButton.SetActive(false);
     }
 
     //Allows the user to go to loadout screen before moving onto the next level
