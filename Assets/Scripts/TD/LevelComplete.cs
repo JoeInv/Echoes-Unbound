@@ -29,7 +29,8 @@ public class LevelComplete : MonoBehaviour
     {
         if (levelEnded) return;
         levelEnded = true;
-
+        AudioManager.Instance.StopMusic();
+        AudioManager.Instance.WinSFX();
         Debug.Log($"Level {levelNumber} completed!");
         SaveManager.Instance.CompleteLevel(levelNumber);
        
@@ -49,7 +50,8 @@ public class LevelComplete : MonoBehaviour
         levelEnded = true;
 
         Debug.Log("Level failed");
-
+        AudioManager.Instance.StopMusic();
+        AudioManager.Instance.LoseSFX();
         if (losePanel != null) losePanel.SetActive(true);
         if (pauseButton != null) pauseButton.SetActive(false);
     }

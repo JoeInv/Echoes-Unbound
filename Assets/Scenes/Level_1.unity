@@ -1628,8 +1628,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
   audioMixer: {fileID: 24100000, guid: 1fac8deb2497ca640860ec65b53beb85, type: 2}
   musicSource: {fileID: 1805991383}
-  sfxSource: {fileID: 0}
-  buttonClip: {fileID: 0}
+  sfxSource: {fileID: 706131606}
+  buttonClip: {fileID: 8300000, guid: c1bacc099d3cd5b48b3284df3cd82a0a, type: 3}
+  winClip: {fileID: 8300000, guid: 4b8ae95b4896ed94bb4e66c259473bd7, type: 3}
+  loseClip: {fileID: 8300000, guid: db3853c0ee8a37e45a8fd6b7499b0986, type: 3}
 --- !u!4 &298589143
 Transform:
   m_ObjectHideFlags: 0
@@ -2080,6 +2082,7 @@ MonoBehaviour:
   freezeCooldown: 10
   freezeRadius: 2
   freezeDuration: 2
+  freezeClip: {fileID: 8300000, guid: 294710b44e6d11140bd33cba7f6399cd, type: 3}
 --- !u!4 &394117668 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2708824681082252324, guid: 49aa2b243dbae2249a6d0cfc83cc6a17, type: 3}
@@ -28980,19 +28983,29 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Spawner
   waves:
   - spawnEntries:
+    - enemyPrefab: {fileID: 6011606290602353977, guid: 298493a7b836eb64baaaf65dc48b8755, type: 3}
+      weight: 3
+    - enemyPrefab: {fileID: 6011606290602353977, guid: ad580f8a784d3094cb72deb01372f458, type: 3}
+      weight: 3
+    waveName: Wave 1
+    totalEnemies: 3
+    spawnInterval: 3
+  - spawnEntries:
     - enemyPrefab: {fileID: 4681664992057549090, guid: e927033bf081a42439b74292b2198a9e, type: 3}
       weight: 3
-    - enemyPrefab: {fileID: 6011606290602353977, guid: 298493a7b836eb64baaaf65dc48b8755, type: 3}
-      weight: 2
-    waveName: Wave 1
+    - enemyPrefab: {fileID: 6011606290602353977, guid: ad580f8a784d3094cb72deb01372f458, type: 3}
+      weight: 0.5
+    waveName: Wave 2
     totalEnemies: 4
-    spawnInterval: 2.5
+    spawnInterval: 3
   - spawnEntries:
     - enemyPrefab: {fileID: 4681664992057549090, guid: e927033bf081a42439b74292b2198a9e, type: 3}
       weight: 3
     - enemyPrefab: {fileID: 6011606290602353977, guid: 298493a7b836eb64baaaf65dc48b8755, type: 3}
       weight: 1
-    waveName: Wave 2
+    - enemyPrefab: {fileID: 6011606290602353977, guid: ad580f8a784d3094cb72deb01372f458, type: 3}
+      weight: 1
+    waveName: Wave 3
     totalEnemies: 6
     spawnInterval: 2
   - spawnEntries:
@@ -29000,7 +29013,7 @@ MonoBehaviour:
       weight: 3
     - enemyPrefab: {fileID: 6011606290602353977, guid: 3f4dffec48f6cd046b6a90208781907c, type: 3}
       weight: 0.5
-    waveName: Wave 3
+    waveName: Wave 4
     totalEnemies: 4
     spawnInterval: 2
   - spawnEntries:
@@ -29010,17 +29023,17 @@ MonoBehaviour:
       weight: 2
     - enemyPrefab: {fileID: 6011606290602353977, guid: 0b5dc4f4092c6744aa0ecc143be1531c, type: 3}
       weight: 2
-    waveName: Wave 4
+    waveName: Wave 5
     totalEnemies: 8
     spawnInterval: 2
   - spawnEntries:
     - enemyPrefab: {fileID: 4681664992057549090, guid: a5aed4ccc5ea9d24caae3e503f7a06d4, type: 3}
       weight: 3
     - enemyPrefab: {fileID: 6011606290602353977, guid: 72169b35d0840954eaee0feae0ade3c8, type: 3}
-      weight: 1
+      weight: 2
     - enemyPrefab: {fileID: 6011606290602353977, guid: 298493a7b836eb64baaaf65dc48b8755, type: 3}
       weight: 1
-    waveName: Wave 5
+    waveName: Wave 6
     totalEnemies: 8
     spawnInterval: 4
   - spawnEntries:
@@ -29034,22 +29047,8 @@ MonoBehaviour:
       weight: 2
     - enemyPrefab: {fileID: 6011606290602353977, guid: 7d0ed6e1cff33bb45862e4aa5466047b, type: 3}
       weight: 1
-    waveName: Wave 6
-    totalEnemies: 12
-    spawnInterval: 2.5
-  - spawnEntries:
-    - enemyPrefab: {fileID: 4681664992057549090, guid: 701b4c4667dad02468be60fb0893b635, type: 3}
-      weight: 4
-    - enemyPrefab: {fileID: 4681664992057549090, guid: 701b4c4667dad02468be60fb0893b635, type: 3}
-      weight: 4
-    - enemyPrefab: {fileID: 4681664992057549090, guid: e927033bf081a42439b74292b2198a9e, type: 3}
-      weight: 3
-    - enemyPrefab: {fileID: 6011606290602353977, guid: 7d0ed6e1cff33bb45862e4aa5466047b, type: 3}
-      weight: 2
-    - enemyPrefab: {fileID: 6011606290602353977, guid: 0b5dc4f4092c6744aa0ecc143be1531c, type: 3}
-      weight: 2.5
     waveName: Wave 7
-    totalEnemies: 12
+    totalEnemies: 10
     spawnInterval: 2
   - spawnEntries:
     - enemyPrefab: {fileID: 4681664992057549090, guid: e927033bf081a42439b74292b2198a9e, type: 3}
@@ -29059,6 +29058,38 @@ MonoBehaviour:
     waveName: Wave 8
     totalEnemies: 10
     spawnInterval: 2
+  - spawnEntries:
+    - enemyPrefab: {fileID: 4681664992057549090, guid: e927033bf081a42439b74292b2198a9e, type: 3}
+      weight: 2
+    - enemyPrefab: {fileID: 4681664992057549090, guid: 373de18519c407745a82a9091414c0dd, type: 3}
+      weight: 3
+    - enemyPrefab: {fileID: 4681664992057549090, guid: a5aed4ccc5ea9d24caae3e503f7a06d4, type: 3}
+      weight: 2
+    - enemyPrefab: {fileID: 6011606290602353977, guid: 7d0ed6e1cff33bb45862e4aa5466047b, type: 3}
+      weight: 2
+    - enemyPrefab: {fileID: 4681664992057549090, guid: 701b4c4667dad02468be60fb0893b635, type: 3}
+      weight: 3
+    waveName: Wave 9
+    totalEnemies: 14
+    spawnInterval: 1.8
+  - spawnEntries:
+    - enemyPrefab: {fileID: 4681664992057549090, guid: e927033bf081a42439b74292b2198a9e, type: 3}
+      weight: 2
+    - enemyPrefab: {fileID: 4681664992057549090, guid: 373de18519c407745a82a9091414c0dd, type: 3}
+      weight: 3
+    - enemyPrefab: {fileID: 4681664992057549090, guid: a5aed4ccc5ea9d24caae3e503f7a06d4, type: 3}
+      weight: 3
+    - enemyPrefab: {fileID: 6011606290602353977, guid: 7d0ed6e1cff33bb45862e4aa5466047b, type: 3}
+      weight: 2
+    - enemyPrefab: {fileID: 4681664992057549090, guid: 701b4c4667dad02468be60fb0893b635, type: 3}
+      weight: 2
+    - enemyPrefab: {fileID: 6011606290602353977, guid: 3f4dffec48f6cd046b6a90208781907c, type: 3}
+      weight: 1
+    - enemyPrefab: {fileID: 6011606290602353977, guid: 72169b35d0840954eaee0feae0ade3c8, type: 3}
+      weight: 2
+    waveName: Wave 10
+    totalEnemies: 16
+    spawnInterval: 1.8
   path: {fileID: 1648976311}
   waveCounter: {fileID: 1688084844}
 --- !u!114 &654726139
@@ -31046,7 +31077,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0.00012207031, y: 0.00012207031}
+  m_AnchoredPosition: {x: 0, y: 0.00012207031}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &891791009
@@ -34012,7 +34043,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 0.5}
   m_AnchorMax: {x: 1, y: 0.5}
-  m_AnchoredPosition: {x: -0.00012207031, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 3160.7002, y: 1095.6897}
   m_Pivot: {x: 1, y: 0.5}
 --- !u!114 &1389672284
@@ -44127,6 +44158,7 @@ GameObject:
   - component: {fileID: 1599318362}
   - component: {fileID: 1599318361}
   - component: {fileID: 1599318364}
+  - component: {fileID: 1599318365}
   m_Layer: 5
   m_Name: Button
   m_TagString: Untagged
@@ -44263,6 +44295,22 @@ MonoBehaviour:
   catchButtonUI: {fileID: 1599318361}
   catalog: {fileID: 11400000, guid: 26e4e6b905ad0284aa850bf95ac5c5c5, type: 2}
   catchResultPanel: {fileID: 1952538913}
+  failSound: {fileID: 8300000, guid: 313368cb2bf1031459ecaa397b1715f4, type: 3}
+  successSound: {fileID: 8300000, guid: 371debd9e60bf514c9be17c3184fea2d, type: 3}
+  catchVisual: {fileID: 1599318365}
+  catchCooldown: 3
+--- !u!114 &1599318365
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1599318359}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47a1620f6277eea4ab72f19f8a388c3e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonAvailbility
 --- !u!4 &1601958312 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2708824681082252324, guid: 49aa2b243dbae2249a6d0cfc83cc6a17, type: 3}

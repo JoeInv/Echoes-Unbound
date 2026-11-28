@@ -28,6 +28,7 @@ public class PlayerAbilityManager : MonoBehaviour
     [SerializeField] private float freezeCooldown = 30f;
     [SerializeField] private float freezeRadius = 2f;
     [SerializeField] private float freezeDuration = 2f;
+    [SerializeField] private AudioClip freezeClip;
     private float freezeTimer;
 
     // Read-only ability states used by UI and button availability checks.
@@ -128,6 +129,7 @@ public class PlayerAbilityManager : MonoBehaviour
 
         if (freezePrefab != null)
         {
+            AudioManager.Instance.PlaySFX(freezeClip);
             Instantiate(freezePrefab, worldPos, Quaternion.identity);
         }
 

@@ -131,3 +131,4 @@ MonoBehaviour:
   fuseTime: 1.25
   radius: 1
   damage: 50
+  explosionClip: {fileID: 8300000, guid: a65f53ddc23384648b917cc4618dd7aa, type: 3}

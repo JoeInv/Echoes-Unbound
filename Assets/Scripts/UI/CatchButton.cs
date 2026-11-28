@@ -8,11 +8,28 @@ public class CatchButton : MonoBehaviour
     [SerializeField] private Button catchButtonUI;
     [SerializeField] private EchoCatalog catalog;
     [SerializeField] private CatchResult catchResultPanel;
-    
+    [SerializeField] private AudioClip failSound;
+    [SerializeField] private AudioClip successSound;
+    [SerializeField] private ButtonAvailbility catchVisual;
+    [SerializeField] private float catchCooldown = 5f;
+    private float cooldownTimer = 0f;
+    private bool CooldownReady => cooldownTimer <= 0f;
+    private float CooldownProgress => 1f - Mathf.Clamp01(cooldownTimer / catchCooldown);
+
     void Update()
     {
+        if (cooldownTimer > 0f) 
+        { 
+            cooldownTimer -= Time.deltaTime;
+        }
+
+        if (catchVisual != null)
+        {
+            catchVisual.SetProgress(CooldownProgress);
+        }
         RobotBase selectedEnemy = selectionIndicator.Selected as RobotBase;
-        catchButtonUI.interactable = selectedEnemy != null && selectedEnemy.isCatchable;
+        bool hasValidTarget = selectedEnemy != null && selectedEnemy.isCatchable;
+        catchButtonUI.interactable = hasValidTarget && CooldownReady;
     }
 
     public void OnCatchButtonPressed()
@@ -27,7 +44,14 @@ public class CatchButton : MonoBehaviour
         bool caught = selectedEnemy.tryCatch();
         if (caught && entry != null)
         {
+            AudioManager.Instance.PlaySFX(successSound);
+            cooldownTimer = catchCooldown;
             catchResultPanel.ShowCatch(entry.name, entry.icon);
+        }
+        else
+        {
+            AudioManager.Instance.PlaySFX(failSound);
+            cooldownTimer = catchCooldown;
         }
     }
 }

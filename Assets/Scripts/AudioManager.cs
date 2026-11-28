@@ -6,11 +6,13 @@ using UnityEngine.Audio;
 //This script is used to manage the audio and split the music and sfx audio into their own things
 public class AudioManager : MonoBehaviour
 {
-    public static AudioManager Instance {get; private set;}
+    public static AudioManager Instance { get; private set; }
     [SerializeField] private AudioMixer audioMixer;
     [SerializeField] private AudioSource musicSource;
     [SerializeField] private AudioSource sfxSource;
     [SerializeField] private AudioClip buttonClip;
+    [SerializeField] private AudioClip winClip;
+    [SerializeField] private AudioClip loseClip;
     private const string MusicParam = "MusicVol";
     private const string SFXParam = "SFXVol";
 
@@ -46,6 +48,11 @@ public class AudioManager : MonoBehaviour
         musicSource.Play();
     }
 
+    public void StopMusic()
+    {
+        musicSource.Stop();
+    }
+
     public void PlaySFX(AudioClip clip)
     {
         if (sfxSource == null || clip == null) return;
@@ -56,6 +63,18 @@ public class AudioManager : MonoBehaviour
     {
         if (sfxSource == null || buttonClip == null) return;
         sfxSource.PlayOneShot(buttonClip);
+    }
+
+    public void WinSFX()
+    {
+        if (sfxSource == null || winClip == null) return;
+        sfxSource.PlayOneShot(winClip);
+    }
+
+    public void LoseSFX()
+    {
+        if (sfxSource == null || loseClip == null) return;
+        sfxSource.PlayOneShot(loseClip);
     }
 
     public void SetMusicVolume(float volume01)

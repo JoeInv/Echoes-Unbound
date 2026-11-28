@@ -32,10 +32,14 @@ public class SaveManager : MonoBehaviour
         Instance = this;
         DontDestroyOnLoad(this);
 
+        #if UNITY_IOS && !UNITY_EDITOR
+        SQLitePCL.raw.SetProvider(new SQLitePCL.SQLite3Provider_sqlite3());
+        SQLitePCL.raw.FreezeProvider(true);
+        #else
         SQLitePCL.Batteries_V2.Init();
+        #endif
         dbPath = System.IO.Path.Combine(Application.persistentDataPath, "echoesunbound_data.db");
         backupPath = dbPath + ".bak";
-
         //Checks whether the file isn't corrupted or tampered with and then opens the connecion to it
         OpenValidatedDatabase();
 

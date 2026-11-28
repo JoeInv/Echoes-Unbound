@@ -11,6 +11,7 @@ public class Bomb : MonoBehaviour
 
     // Amount of damage dealt to enemies in range.
     [SerializeField] private float damage = 50f;
+    [SerializeField] private AudioClip explosionClip;
 
     private void Start()
     {
@@ -20,6 +21,7 @@ public class Bomb : MonoBehaviour
 
     private void Explode()
     {
+        AudioManager.Instance.PlaySFX(explosionClip);
         // Check every active enemy to see if they're close enough to be damaged.
         foreach (RobotBase enemy in RobotBase.ActiveEnemies.ToArray())
         {

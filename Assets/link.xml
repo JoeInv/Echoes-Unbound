@@ -1,0 +1,7 @@
+<linker>
+  <assembly fullname="Assembly-CSharp">
+    <type fullname="SaveState" preserve="all"/>
+    <type fullname="PlayerEchoes" preserve="all"/>
+    <type fullname="UnlockedAbilities" preserve="all"/>
+  </assembly>
+</linker>
