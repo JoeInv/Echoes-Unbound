@@ -75,13 +75,26 @@ public class PlayerAbilityManager : MonoBehaviour
         HandleTap();
 
         // Update any UI visuals that represent ability readiness.
-        if (bombVisual != null) bombVisual.SetProgress(BombCooldownProgress);
-        if (freezeVisual != null) freezeVisual.SetProgress(FreezeCooldownProgress);
+        if (bombVisual != null) 
+        {
+            if (activeAbility == ActiveAbility.Bomb) bombVisual.SetSelected(true);
+            else bombVisual.SetProgress(BombCooldownProgress);
+        }
+        if (freezeVisual != null) 
+        {
+            if (activeAbility == ActiveAbility.Freeze) freezeVisual.SetSelected(true);
+            else freezeVisual.SetProgress(FreezeCooldownProgress);
+        }
     }
 
     public void BombPressed()
     {
         AudioManager.Instance.ButtonSFX();
+        if ( activeAbility == ActiveAbility.Bomb)
+        {
+            activeAbility = ActiveAbility.None;
+            return;
+        }
         // Queue a bomb only if it is available and not on cooldown.
         if (!BombReady) return;
         activeAbility = ActiveAbility.Bomb;
@@ -90,6 +103,11 @@ public class PlayerAbilityManager : MonoBehaviour
     public void FreezePressed()
     {
         AudioManager.Instance.ButtonSFX();
+        if ( activeAbility == ActiveAbility.Freeze)
+        {
+            activeAbility = ActiveAbility.None;
+            return;
+        }
         // Queue a freeze blast only when the freeze cooldown is ready.
         if (!FreezeReady) return;
         activeAbility = ActiveAbility.Freeze;

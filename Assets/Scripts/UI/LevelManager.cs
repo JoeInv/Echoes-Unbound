@@ -1,3 +1,4 @@
+using Unity.VectorGraphics;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -13,6 +14,7 @@ public class LevelManager : MonoBehaviour
         public int levelNumber;
         public string sceneName;
         public Button button;
+        public Sprite levelImage;
     }
 
     [SerializeField] private LevelButton[] levelButtons;
@@ -27,10 +29,17 @@ public class LevelManager : MonoBehaviour
         }
     }
 
+    public LevelButton GetLevelButton(string sceneName)
+    {
+        return System.Array.Find(levelButtons,lb => lb.sceneName == sceneName);
+    }
     public void LoadLevel(string sceneName)
     {
         AudioManager.Instance.ButtonSFX();
         levelSelectPanel.SetActive(false);
-        loadoutManager.Open(sceneName);
+        LevelButton matched = GetLevelButton(sceneName);
+        int levelNumber = matched != null ? matched.levelNumber : 0;
+        Sprite levelImage = matched != null ? matched.levelImage : null;
+        loadoutManager.Open(sceneName, levelNumber, levelImage);
     }
 }

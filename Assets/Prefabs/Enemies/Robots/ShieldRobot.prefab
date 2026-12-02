@@ -108,16 +108,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cac524b6bef9b64eb8584f666e3d082, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShielderRobot
-  currencyReward: 5
+  currencyReward: 15
   speed: 2
-  health: 10
+  health: 15
   arrivalDistance: 0.05
   slowTintColor: {r: 0, g: 1, b: 0, a: 1}
   selectionIndicator: {fileID: 2333610796310616515}
   enemyName: Shield Robot
+  useAnimations: 0
   shieldRadius: 1
   shieldCooldown: 5
-  shieldDuration: 5
+  shieldDuration: 4
   shieldVisual: {fileID: 7540050368789695452}
 --- !u!95 &3008501376777833829
 Animator:

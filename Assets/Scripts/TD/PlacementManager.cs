@@ -13,6 +13,7 @@ public class PlacementManager : MonoBehaviour
     [SerializeField] private GameObject freezeButton;
     private int selectedIndex = -1;
     public bool IsPlacing => selectedIndex >= 0;
+    public int SelectedIndex => selectedIndex;
     public IReadOnlyList<EchoLoadout> EchoLoadouts => echoLoadouts;
     public event System.Action<EchoLoadout> OnLoadoutAdded;
 
@@ -109,6 +110,14 @@ public class PlacementManager : MonoBehaviour
     public void SelectEcho(int index)
     {
         AudioManager.Instance.ButtonSFX();
+
+        if (selectedIndex == index)
+        {
+            selectedIndex = -1; // Deselect if the same button is pressed again
+            HideMarkers();
+            return;
+        }
+
         EchoLoadout loadout = echoLoadouts[index];
         if (loadout.availableCount <= 0)
         {

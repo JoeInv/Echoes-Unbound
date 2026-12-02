@@ -109,7 +109,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EchoEnemyBase
   currencyReward: 5
   speed: 2
-  health: 10
+  health: 25
   arrivalDistance: 0.05
   slowTintColor: {r: 0, g: 1, b: 0, a: 1}
   selectionIndicator: {fileID: 4556839686949730177}

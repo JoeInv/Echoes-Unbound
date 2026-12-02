@@ -107,13 +107,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f1f86ca8dc476cd4c95daa5fa61bce5f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StunRobot
-  currencyReward: 5
+  currencyReward: 15
   speed: 2
-  health: 10
+  health: 15
   arrivalDistance: 0.05
   slowTintColor: {r: 0, g: 1, b: 0, a: 1}
   selectionIndicator: {fileID: 2333610796310616515}
   enemyName: Stun Robot
+  useAnimations: 0
   stunDuration: 2
   stunRange: 2
   stunCooldown: 5
@@ -148,12 +149,24 @@ PrefabInstance:
     m_TransformParent: {fileID: 2840862712340017609}
     m_Modifications:
     - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.300685
+      objectReference: {fileID: 0}
+    - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.17182
+      objectReference: {fileID: 0}
+    - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.8591
+      objectReference: {fileID: 0}
+    - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.0022061467
+      value: -0.021
       objectReference: {fileID: 0}
     - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.004412271
+      value: -0.003
       objectReference: {fileID: 0}
     - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
       propertyPath: m_LocalPosition.z

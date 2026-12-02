@@ -38,7 +38,7 @@ public class Sprig : EchoBase, IBuffSource
                 float distance = (echo.transform.position - transform.position).sqrMagnitude;
                 if (distance <= BuffRadius * BuffRadius)
                 {
-                    GameObject effect = Instantiate(buffEffectPrefab, echo.transform.position, Quaternion.identity, echo.transform);
+                    GameObject effect = Instantiate(buffEffectPrefab, echo.transform);
                     effect.transform.localPosition = new Vector3(-0.1f, 0.1f, 0f); 
                     activeBuffEffects[echo] = effect;
                 }

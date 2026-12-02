@@ -364,7 +364,7 @@ public class EchoBase : MonoBehaviour, IsSelectable
 
         Upgrade tiers = GetTiers(type)[GetCurrentTier(type)];
 
-        if (!Currency.Instance.SpendCurrency(tiers.cost))
+        if (!Currency.Instance.SpendCurrency(GetNextUpgradeCost(type)))
         {
             Debug.Log($"Not enough currency to upgrade {type}. Required: {tiers.cost}, Available: {Currency.Instance.CurrentCurrency}");
             return false; // Not enough currency

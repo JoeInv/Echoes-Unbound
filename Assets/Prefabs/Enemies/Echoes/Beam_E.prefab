@@ -109,7 +109,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EchoEnemyBase
   currencyReward: 5
   speed: 2
-  health: 10
+  health: 25
   arrivalDistance: 0.05
   slowTintColor: {r: 0, g: 1, b: 0, a: 1}
   selectionIndicator: {fileID: 4556839686949730177}
@@ -148,11 +148,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.50326777
+      value: 0.54418343
       objectReference: {fileID: 0}
     - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.31950402
+      value: 0.35432994
       objectReference: {fileID: 0}
     - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
       propertyPath: m_LocalScale.z
@@ -160,11 +160,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.0096
+      value: -0.006
       objectReference: {fileID: 0}
     - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.0021
+      value: -0.004
       objectReference: {fileID: 0}
     - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
       propertyPath: m_LocalPosition.z

@@ -84,12 +84,12 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 5
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 6991849013916550155, guid: 47557e4d2188a6248b446089a345b973, type: 3}
+  m_Sprite: {fileID: 4035959289877228764, guid: 75525e79124ba3d4ab6f6d5aa7ea13c8, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 0.22, y: 0.28}
+  m_Size: {x: 0.390625, y: 0.4375}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -109,11 +109,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::StandardRobot
   currencyReward: 5
   speed: 2
-  health: 20
+  health: 30
   arrivalDistance: 0.05
   slowTintColor: {r: 0, g: 1, b: 0, a: 1}
   selectionIndicator: {fileID: 2333610796310616515}
   enemyName: Standard Robot
+  useAnimations: 0
 --- !u!95 &-1145628902813181555
 Animator:
   serializedVersion: 7
@@ -145,12 +146,24 @@ PrefabInstance:
     m_TransformParent: {fileID: 2840862712340017609}
     m_Modifications:
     - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.39228
+      objectReference: {fileID: 0}
+    - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.22416
+      objectReference: {fileID: 0}
+    - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1.1208
+      objectReference: {fileID: 0}
+    - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.0022061467
+      value: 0.018
       objectReference: {fileID: 0}
     - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.004412271
+      value: 0.001
       objectReference: {fileID: 0}
     - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
       propertyPath: m_LocalPosition.z

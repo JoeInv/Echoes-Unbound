@@ -55,17 +55,17 @@ MonoBehaviour:
   selectionIndicator: {fileID: 732349996664161877}
   damageUpgrades:
   - bonus: 2
-    cost: 10
+    cost: 15
   - bonus: 3
-    cost: 25
+    cost: 35
   - bonus: 4
     cost: 50
   rangeUpgrades:
-  - bonus: 0.5
-    cost: 10
-  - bonus: 1
+  - bonus: 0.4
     cost: 25
-  - bonus: 1.5
+  - bonus: 0.5
+    cost: 40
+  - bonus: 0.6
     cost: 50
   attackSpeedUpgrades:
   - bonus: 0.15
@@ -74,7 +74,6 @@ MonoBehaviour:
     cost: 50
   - bonus: 0.2
     cost: 100
-  rangeIndicatorColor: {r: 1, g: 1, b: 1, a: 0.5}
   slowMultiplier: 0.5
   slowDuration: 2
 --- !u!212 &7134632185906774253

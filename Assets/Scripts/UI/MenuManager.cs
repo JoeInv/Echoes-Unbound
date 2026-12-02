@@ -9,6 +9,7 @@ public class MenuManager : MonoBehaviour
     [SerializeField] private GameObject collectionPanel;
     [SerializeField] private GameObject fusionPanel;
     [SerializeField] private LoadoutManager loadoutManager;
+    [SerializeField] private LevelManager levelManager;
 
     private void Start()
     {
@@ -18,7 +19,10 @@ public class MenuManager : MonoBehaviour
             string sceneName = PendingLoadout.SceneName;
             PendingLoadout.SceneName = null;
             mainMenu.SetActive(false);
-            loadoutManager.Open(sceneName);  
+            LevelManager.LevelButton matched = levelManager.GetLevelButton(sceneName);
+            int levelNumber = matched != null ? matched.levelNumber : 0;
+            Sprite levelImage = matched != null ? matched.levelImage : null;
+            loadoutManager.Open(sceneName, levelNumber, levelImage);  
         }
     }
 

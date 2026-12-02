@@ -12,6 +12,8 @@ public class LoadoutManager : MonoBehaviour
     [SerializeField] private Transform cardContainer;
     [SerializeField] private Button startButton;
     [SerializeField] private GameObject levelSelect;
+    [SerializeField] private Image levelPreviewImage;
+    [SerializeField] private TMP_Text levelPreviewLabel;
     [SerializeField] private int maxSlots = SaveManager.MaxLoadoutSlots;
     [SerializeField] private int maxPerSlot = 3;
     private Color normalColor = Color.white;
@@ -30,10 +32,12 @@ public class LoadoutManager : MonoBehaviour
         BuildSelectionList();
     }
 
-    public void Open(string sceneName)
+    public void Open(string sceneName, int levelNumber, Sprite levelImage)
     {
         targetScene = sceneName;
         gameObject.SetActive(true);
+        if (levelPreviewImage  != null) levelPreviewImage.sprite = levelImage;
+        if (levelPreviewLabel != null) levelPreviewLabel.text = $"Level {levelNumber}";
     }
 
     public void OnBackPressed()

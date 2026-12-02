@@ -84,12 +84,12 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 5
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 6991849013916550155, guid: 2c89d9818c3fbce4fae084790ea54cb8, type: 3}
+  m_Sprite: {fileID: 4035959289877228764, guid: 1aa84063d8f24ea4aac53e27a7e80329, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 0.22, y: 0.28}
+  m_Size: {x: 0.390625, y: 0.4375}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -107,13 +107,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c15bc3537e2e1e94186ff3cd4fae4131, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StandardRobot
-  currencyReward: 5
-  speed: 0.5
+  currencyReward: 10
+  speed: 1
   health: 50
   arrivalDistance: 0.05
   slowTintColor: {r: 0, g: 1, b: 0, a: 1}
   selectionIndicator: {fileID: 2333610796310616515}
   enemyName: Heavy Robot
+  useAnimations: 0
 --- !u!95 &8639713411806025860
 Animator:
   serializedVersion: 7
@@ -145,12 +146,20 @@ PrefabInstance:
     m_TransformParent: {fileID: 2840862712340017609}
     m_Modifications:
     - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.42832997
+      objectReference: {fileID: 0}
+    - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.24798
+      objectReference: {fileID: 0}
+    - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.0022061467
+      value: 0.015
       objectReference: {fileID: 0}
     - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.004412271
+      value: -0.009
       objectReference: {fileID: 0}
     - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
       propertyPath: m_LocalPosition.z

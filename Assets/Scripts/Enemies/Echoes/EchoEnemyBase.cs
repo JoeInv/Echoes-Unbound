@@ -5,9 +5,11 @@ using UnityEngine;
 public class EchoEnemyBase : RobotBase
 {
     public override bool isCatchable => true;
+    private float minCatchChance = 0.15f;
+    private float maxCatchChance = 1f;
     [SerializeField] private int echoID; // Unique echo ID for this enemy
     public int EchoId => echoID; 
-    public float CatchChance => (3 * maxHealth - 2 * health) / (3 * maxHealth); // Catch chance increases as health decreases
+    public float CatchChance => Mathf.Lerp(maxCatchChance, minCatchChance, health / maxHealth); // Catch chance increases as health decreases
 
     public override bool tryCatch()
     {

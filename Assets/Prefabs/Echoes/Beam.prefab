@@ -113,9 +113,27 @@ MonoBehaviour:
   attackCooldown: 1
   projectilePrefab: {fileID: 0}
   selectionIndicator: {fileID: 732349996664161877}
-  damageUpgrades: []
-  rangeUpgrades: []
-  attackSpeedUpgrades: []
+  damageUpgrades:
+  - bonus: 0.5
+    cost: 15
+  - bonus: 0.5
+    cost: 35
+  - bonus: 1
+    cost: 50
+  rangeUpgrades:
+  - bonus: 0.2
+    cost: 25
+  - bonus: 0.3
+    cost: 40
+  - bonus: 0.3
+    cost: 50
+  attackSpeedUpgrades:
+  - bonus: 0.1
+    cost: 25
+  - bonus: 0.1
+    cost: 50
+  - bonus: 0.1
+    cost: 100
   beamWidth: 0.2
   beamHeightOffset: 0.15
   beamLinePrefab: {fileID: 535995916717348142, guid: 36b5083be0f6ae344ba54e927252e6c6, type: 3}
@@ -152,23 +170,23 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.4798644
+      value: 0.55006856
       objectReference: {fileID: 0}
     - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.3217002
+      value: 0.3687649
       objectReference: {fileID: 0}
     - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
       propertyPath: m_LocalScale.z
-      value: 0.5132733
+      value: 0.58836514
       objectReference: {fileID: 0}
     - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.0028
+      value: -0.006
       objectReference: {fileID: 0}
     - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.0098
+      value: -0.003
       objectReference: {fileID: 0}
     - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
       propertyPath: m_LocalPosition.z

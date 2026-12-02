@@ -115,9 +115,9 @@ MonoBehaviour:
   selectionIndicator: {fileID: 4550988998582883001}
   damageUpgrades:
   - bonus: 2
-    cost: 10
+    cost: 15
   - bonus: 3
-    cost: 25
+    cost: 35
   - bonus: 4
     cost: 50
   rangeUpgrades: []
@@ -159,16 +159,24 @@ PrefabInstance:
     m_TransformParent: {fileID: 4185091412051100877}
     m_Modifications:
     - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.17354749
+      objectReference: {fileID: 0}
+    - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.09917
+      objectReference: {fileID: 0}
+    - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
       propertyPath: m_LocalScale.z
-      value: 0.5
+      value: 0.2479
       objectReference: {fileID: 0}
     - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.0021853447
+      value: 0.0053
       objectReference: {fileID: 0}
     - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.0045499504
+      value: -0.0023
       objectReference: {fileID: 0}
     - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
       propertyPath: m_LocalPosition.z

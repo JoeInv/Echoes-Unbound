@@ -235,7 +235,7 @@ public class RobotBase : MonoBehaviour, IsSelectable
         Destroy(gameObject);
     }
 
-    // Applies a slow effect to the enemy, modifying its speed for a specified duration (Bloog only rn)
+    // Applies a slow effect to the enemy, modifying its speed for a specified duration
     public void ApplySlow(float multiplier, float duration)
     {
         if (IsShielded()) return; // If the enemy is shielded, do not apply the slow effect

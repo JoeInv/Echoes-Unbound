@@ -10,6 +10,7 @@ public class TowerHotbar : MonoBehaviour
     [SerializeField] private GameObject echoCardPrefab;
     [SerializeField] private Transform hotbarContainer;
     private readonly List<TMP_Text> countTexts = new List<TMP_Text>();
+    private readonly List<ButtonAvailbility> buttonVisuals = new List<ButtonAvailbility>();
     
     void Start()
     {
@@ -51,6 +52,10 @@ public class TowerHotbar : MonoBehaviour
 
         Button button = cardObj.GetComponent<Button>();
         button.onClick.AddListener(() => placementManager.SelectEcho(index));
+
+        ButtonAvailbility buttonVisual = cardObj.GetComponent<ButtonAvailbility>();
+        buttonVisuals.Add(buttonVisual);
+        if (buttonVisual != null) buttonVisual.SetSelected(false);
     }
 
     private void Update()
@@ -59,6 +64,12 @@ public class TowerHotbar : MonoBehaviour
         for (int i = 0; i < countTexts.Count; i++)
         {
             countTexts[i].text = $"x{loadouts[i].availableCount}";
+        }
+
+        for (int i = 0; i < buttonVisuals.Count; i++)
+        {
+            if (buttonVisuals[i] == null) continue;
+            buttonVisuals[i].SetSelected(i == placementManager.SelectedIndex);
         }
     }
 }

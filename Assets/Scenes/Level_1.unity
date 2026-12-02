@@ -2079,7 +2079,7 @@ MonoBehaviour:
   freezePrefab: {fileID: 93022935156306043, guid: 346d3ae5898dfe04a9f13311b9af756e, type: 3}
   freezeVisual: {fileID: 1522751603}
   freezeButton: {fileID: 1522751597}
-  freezeCooldown: 10
+  freezeCooldown: 30
   freezeRadius: 2
   freezeDuration: 2
   freezeClip: {fileID: 8300000, guid: 294710b44e6d11140bd33cba7f6399cd, type: 3}
@@ -28510,7 +28510,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 99.999, y: -86.003}
+  m_AnchoredPosition: {x: 99.999, y: -108.1}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &554958880
@@ -28989,7 +28989,7 @@ MonoBehaviour:
       weight: 3
     waveName: Wave 1
     totalEnemies: 3
-    spawnInterval: 3
+    spawnInterval: 2.5
   - spawnEntries:
     - enemyPrefab: {fileID: 4681664992057549090, guid: e927033bf081a42439b74292b2198a9e, type: 3}
       weight: 3
@@ -28997,7 +28997,7 @@ MonoBehaviour:
       weight: 0.5
     waveName: Wave 2
     totalEnemies: 4
-    spawnInterval: 3
+    spawnInterval: 2.5
   - spawnEntries:
     - enemyPrefab: {fileID: 4681664992057549090, guid: e927033bf081a42439b74292b2198a9e, type: 3}
       weight: 3
@@ -29007,7 +29007,7 @@ MonoBehaviour:
       weight: 1
     waveName: Wave 3
     totalEnemies: 6
-    spawnInterval: 2
+    spawnInterval: 1.8
   - spawnEntries:
     - enemyPrefab: {fileID: 4681664992057549090, guid: 701b4c4667dad02468be60fb0893b635, type: 3}
       weight: 3
@@ -29015,7 +29015,7 @@ MonoBehaviour:
       weight: 0.5
     waveName: Wave 4
     totalEnemies: 4
-    spawnInterval: 2
+    spawnInterval: 1.6
   - spawnEntries:
     - enemyPrefab: {fileID: 4681664992057549090, guid: 701b4c4667dad02468be60fb0893b635, type: 3}
       weight: 3
@@ -29025,7 +29025,7 @@ MonoBehaviour:
       weight: 2
     waveName: Wave 5
     totalEnemies: 8
-    spawnInterval: 2
+    spawnInterval: 1.5
   - spawnEntries:
     - enemyPrefab: {fileID: 4681664992057549090, guid: a5aed4ccc5ea9d24caae3e503f7a06d4, type: 3}
       weight: 3
@@ -29035,7 +29035,7 @@ MonoBehaviour:
       weight: 1
     waveName: Wave 6
     totalEnemies: 8
-    spawnInterval: 4
+    spawnInterval: 2.5
   - spawnEntries:
     - enemyPrefab: {fileID: 4681664992057549090, guid: a5aed4ccc5ea9d24caae3e503f7a06d4, type: 3}
       weight: 4
@@ -29049,7 +29049,7 @@ MonoBehaviour:
       weight: 1
     waveName: Wave 7
     totalEnemies: 10
-    spawnInterval: 2
+    spawnInterval: 1.4
   - spawnEntries:
     - enemyPrefab: {fileID: 4681664992057549090, guid: e927033bf081a42439b74292b2198a9e, type: 3}
       weight: 3
@@ -29057,7 +29057,7 @@ MonoBehaviour:
       weight: 3
     waveName: Wave 8
     totalEnemies: 10
-    spawnInterval: 2
+    spawnInterval: 1.3
   - spawnEntries:
     - enemyPrefab: {fileID: 4681664992057549090, guid: e927033bf081a42439b74292b2198a9e, type: 3}
       weight: 2
@@ -29071,7 +29071,7 @@ MonoBehaviour:
       weight: 3
     waveName: Wave 9
     totalEnemies: 14
-    spawnInterval: 1.8
+    spawnInterval: 1.2
   - spawnEntries:
     - enemyPrefab: {fileID: 4681664992057549090, guid: e927033bf081a42439b74292b2198a9e, type: 3}
       weight: 2
@@ -29089,7 +29089,7 @@ MonoBehaviour:
       weight: 2
     waveName: Wave 10
     totalEnemies: 16
-    spawnInterval: 1.8
+    spawnInterval: 1.1
   path: {fileID: 1648976311}
   waveCounter: {fileID: 1688084844}
 --- !u!114 &654726139
@@ -29969,8 +29969,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 406.90173}
-  m_SizeDelta: {x: 0, y: -813.8035}
+  m_AnchoredPosition: {x: 0, y: 376.56314}
+  m_SizeDelta: {x: 0, y: -753.1263}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &769294199
 MonoBehaviour:
@@ -32375,7 +32375,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -1152, y: 88.59827}
+  m_AnchoredPosition: {x: -1114, y: 115}
   m_SizeDelta: {x: 125.245, y: 74.1221}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1099016888
@@ -33886,7 +33886,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1386993949
 RectTransform:
   m_ObjectHideFlags: 0
@@ -44357,8 +44357,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: -55.444824}
-  m_SizeDelta: {x: 0, y: -453.7503}
+  m_AnchoredPosition: {x: 0, y: -91}
+  m_SizeDelta: {x: 0, y: -508.7391}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1602105754
 MonoBehaviour:
@@ -44646,8 +44646,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 80, y: 21}
-  m_SizeDelta: {x: 200, y: 50}
+  m_AnchoredPosition: {x: -0.00058079, y: -4.1485}
+  m_SizeDelta: {x: 287.269, y: 138.8229}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1634876834
 MonoBehaviour:
@@ -44735,7 +44735,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: -4.270752, y: 0, z: 12.100586, w: 0}
+  m_margin: {x: -4.270752, y: 0, z: -0.57517236, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0

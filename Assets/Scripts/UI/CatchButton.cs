@@ -12,17 +12,12 @@ public class CatchButton : MonoBehaviour
     [SerializeField] private AudioClip successSound;
     [SerializeField] private ButtonAvailbility catchVisual;
     [SerializeField] private float catchCooldown = 5f;
-    private float cooldownTimer = 0f;
-    private bool CooldownReady => cooldownTimer <= 0f;
-    private float CooldownProgress => 1f - Mathf.Clamp01(cooldownTimer / catchCooldown);
+    private float cooldownEndTime = 0f;
+    private bool CooldownReady => Time.time >= cooldownEndTime;
+    private float CooldownProgress => catchCooldown <= 0f  ? 1f :1f - Mathf.Clamp01((cooldownEndTime - Time.time) / catchCooldown);
 
     void Update()
     {
-        if (cooldownTimer > 0f) 
-        { 
-            cooldownTimer -= Time.deltaTime;
-        }
-
         if (catchVisual != null)
         {
             catchVisual.SetProgress(CooldownProgress);
@@ -45,13 +40,13 @@ public class CatchButton : MonoBehaviour
         if (caught && entry != null)
         {
             AudioManager.Instance.PlaySFX(successSound);
-            cooldownTimer = catchCooldown;
+            cooldownEndTime = Time.time + catchCooldown;
             catchResultPanel.ShowCatch(entry.name, entry.icon);
         }
         else
         {
             AudioManager.Instance.PlaySFX(failSound);
-            cooldownTimer = catchCooldown;
+            cooldownEndTime = Time.time + catchCooldown;
         }
     }
 }

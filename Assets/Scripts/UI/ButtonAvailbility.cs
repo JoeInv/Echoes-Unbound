@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -57,6 +58,22 @@ public class ButtonAvailbility : MonoBehaviour
         if (button != null)
         {
             button.interactable = progress >= 1f;
+        }
+    }
+
+    public void SetSelected(bool selected)
+    {
+        if (image != null)
+        {
+            image.color = selected ? inactiveColor : activeColor;
+        }
+        if (cooldownOverlay != null)
+        {
+            cooldownOverlay.fillAmount = 0f;
+        }
+        if (button != null)
+        {
+            button.interactable = true;
         }
     }
 

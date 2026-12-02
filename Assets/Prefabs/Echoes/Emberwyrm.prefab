@@ -114,10 +114,27 @@ MonoBehaviour:
   attackCooldown: 1
   projectilePrefab: {fileID: 0}
   selectionIndicator: {fileID: 732349996664161877}
-  damageUpgrades: []
-  rangeUpgrades: []
-  attackSpeedUpgrades: []
-  rangeIndicatorColor: {r: 1, g: 1, b: 1, a: 0.5}
+  damageUpgrades:
+  - bonus: 0.3
+    cost: 15
+  - bonus: 0.3
+    cost: 35
+  - bonus: 0.4
+    cost: 50
+  rangeUpgrades:
+  - bonus: 0.4
+    cost: 25
+  - bonus: 0.5
+    cost: 40
+  - bonus: 0.6
+    cost: 50
+  attackSpeedUpgrades:
+  - bonus: 0.1
+    cost: 25
+  - bonus: 0.1
+    cost: 50
+  - bonus: 0.1
+    cost: 100
   flameDuration: 2
   flameEffect: {fileID: 4674466119467173395}
 --- !u!95 &8755813906598093785
@@ -2407,7 +2424,7 @@ ParticleSystemRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 4
   m_MaskInteraction: 0
   m_RenderMode: 0
   m_MeshDistribution: 0

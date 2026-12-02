@@ -108,23 +108,23 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Marrowisp
   occupiedSpot: {fileID: 0}
   range: 2
-  damage: 5
+  damage: 4
   attackCooldown: 1
   projectilePrefab: {fileID: -7735441857831645925, guid: f8a65a184618283479ed1a81260f66f7, type: 3}
   selectionIndicator: {fileID: 4550988998582883001}
   damageUpgrades:
   - bonus: 2
-    cost: 10
+    cost: 15
   - bonus: 3
-    cost: 25
+    cost: 35
   - bonus: 4
     cost: 50
   rangeUpgrades:
-  - bonus: 0.5
-    cost: 10
-  - bonus: 1
+  - bonus: 0.4
     cost: 25
-  - bonus: 1.5
+  - bonus: 0.5
+    cost: 40
+  - bonus: 0.6
     cost: 50
   attackSpeedUpgrades:
   - bonus: 0.15
@@ -133,7 +133,6 @@ MonoBehaviour:
     cost: 50
   - bonus: 0.2
     cost: 100
-  rangeIndicatorColor: {r: 1, g: 1, b: 1, a: 0.5}
 --- !u!1001 &7527056906576546851
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -143,16 +142,24 @@ PrefabInstance:
     m_TransformParent: {fileID: 4185091412051100877}
     m_Modifications:
     - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.24772999
+      objectReference: {fileID: 0}
+    - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.14156
+      objectReference: {fileID: 0}
+    - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
       propertyPath: m_LocalScale.z
-      value: 0.5
+      value: 0.3539
       objectReference: {fileID: 0}
     - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.0021853447
+      value: 0.003
       objectReference: {fileID: 0}
     - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.0045499504
+      value: -0.003
       objectReference: {fileID: 0}
     - target: {fileID: 4573572709618056461, guid: bd5e561b8432e9d4693d7c1cc5d8488b, type: 3}
       propertyPath: m_LocalPosition.z
