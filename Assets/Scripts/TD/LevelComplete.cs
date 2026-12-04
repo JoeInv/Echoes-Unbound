@@ -13,7 +13,7 @@ public class LevelComplete : MonoBehaviour
     [SerializeField] private GameObject pauseButton;
 
     private bool levelEnded; //A guard so nothing double fires when a level is completed
-    private void OnEnable()
+    private void Start()
     {
         spawner.OnAllWavesCompleted += HandleLevelComplete;
         Lives.Instance.OnLivesDepleted += HandleLevelFailed;
